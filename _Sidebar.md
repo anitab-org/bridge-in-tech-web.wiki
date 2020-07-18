@@ -4,7 +4,7 @@
 
 ##### Documentation
 * Development
-  * [BIT development environment setup instructions - tba]()
+  * [BIT web development environment setup instructions - tba]()
 * Work-In-Progress
   * [Community Bonding - Proposal Review](https://docs.google.com/document/d/1uCDCWs8Xyo-3EaUnrLOs48mefXJIN235b1aAswA-s-Y/edit)
   * [Technical Discussions](https://docs.google.com/document/d/1Fi_dvc1f-J0uuTzzzU7pwZV8hAI9iTX5LlI_THcg_ks/edit)
