@@ -26,7 +26,8 @@ Open Source Ambassadors is at least half year contribution program organised by 
 * Create User Journey wireframes
 * Meet on a monthly basis, with all designers to discuss processes
 
+## Metrics to follow:
+Figma metrics for Bridge in Tech [here](https://www.figma.com/file/V22SXBLzMd9bqnita6hfMp/Bridge_in_tech?node-id=0%3A1)
 
 ## Primary Ambassador for this project:
-**Vaishnavi Josh**
-GitHub:  @vj-codes
+**Vuyanzi**
