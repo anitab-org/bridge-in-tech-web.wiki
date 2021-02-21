@@ -14,7 +14,12 @@
 * Minor issues
   * [Typo and Grammatical Errors - Frontend](https://docs.google.com/document/d/12wqYtC8JvhFPqk8-k6T72c9PNZzzch3HW6Zo38jUjw0/edit?usp=sharing) 
 * [Meetings Minutes](https://docs.google.com/document/d/1QRHzy0IWgAE5bjkwI_Lp67Dv50aywGuUmzmWewQ1rpY/edit?usp=sharing)
-* [Design Contributions](https://github.com/anitab-org/bridge-in-tech-web/wiki/Design-Contributions)
+* BIT re-design
+  * [BIT Design discussion doc](https://docs.google.com/document/d/1ex6Mgb9UkblT4pUbvOIaEFZttaCCYu6_3hd3BCLap2w/edit)
+  * [BIT Designer Ideas Figma](https://www.figma.com/file/gNUHi7wnBYNKKdt0Sl2uvm/BIT-Ayush-Nilesh?node-id=0%3A1)
+  * [BIT Design Metrics Guidelines](https://www.figma.com/file/V22SXBLzMd9bqnita6hfMp/Bridge_in_tech?node-id=0%3A1)
+  * [AnitaB.Org Brand Guide](https://docs.google.com/document/d/1hzHHMfPY2M0RSzTPTl_Pp8GjA4f7uW_Tizk_FIw18Eg/edit)
+  * [Design Contributions](https://github.com/anitab-org/bridge-in-tech-web/wiki/Design-Contributions)
   ##### GSoC students
 * [2020 - Maya Treacy](https://github.com/anitab-org/bridge-in-tech-backend/wiki/GSoC-2020-Maya-Treacy)
   * [Final Report](https://gist.github.com/mtreacy002/0e6968595f4b0aa6df8538c6c1155642)
