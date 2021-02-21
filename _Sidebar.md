@@ -11,8 +11,6 @@
   * [Technical Discussions](https://docs.google.com/document/d/1Fi_dvc1f-J0uuTzzzU7pwZV8hAI9iTX5LlI_THcg_ks/edit)
   * [Weekly Scrum Progress Updates](https://docs.google.com/document/d/1GFeYF7LQV7gG0Cu0lE6Yuit0FVhuUxV-B6c1jBxbro8/edit#heading=h.urum71w6ib58)
   * [Roadmap to Production](https://docs.google.com/document/d/1LfB3fSk6Thqwz1_g5foJKnTHDIkxHH69OOsKUTFsUHY/edit?usp=sharing)
-* Minor issues
-  * [Typo and Grammatical Errors - Frontend](https://docs.google.com/document/d/12wqYtC8JvhFPqk8-k6T72c9PNZzzch3HW6Zo38jUjw0/edit?usp=sharing) 
 * [Meetings Minutes](https://docs.google.com/document/d/1QRHzy0IWgAE5bjkwI_Lp67Dv50aywGuUmzmWewQ1rpY/edit?usp=sharing)
 * BIT re-design
   * [BIT Design discussion doc](https://docs.google.com/document/d/1ex6Mgb9UkblT4pUbvOIaEFZttaCCYu6_3hd3BCLap2w/edit)
@@ -21,6 +19,8 @@
   * [AnitaB.Org Brand Guide](https://docs.google.com/document/d/1hzHHMfPY2M0RSzTPTl_Pp8GjA4f7uW_Tizk_FIw18Eg/edit)
   * [Design Contributions](https://github.com/anitab-org/bridge-in-tech-web/wiki/Design-Contributions)
   ##### GSoC students
+* Minor issues
+  * [Typo and Grammatical Errors - Frontend](https://docs.google.com/document/d/12wqYtC8JvhFPqk8-k6T72c9PNZzzch3HW6Zo38jUjw0/edit?usp=sharing) 
 * [2020 - Maya Treacy](https://github.com/anitab-org/bridge-in-tech-backend/wiki/GSoC-2020-Maya-Treacy)
   * [Final Report](https://gist.github.com/mtreacy002/0e6968595f4b0aa6df8538c6c1155642)
 
