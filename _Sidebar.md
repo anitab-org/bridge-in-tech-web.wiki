@@ -20,6 +20,8 @@
   * [BIT Design Metrics Guidelines](https://www.figma.com/file/V22SXBLzMd9bqnita6hfMp/Bridge_in_tech?node-id=0%3A1)
   * [AnitaB.Org Brand Guide](https://drive.google.com/file/d/1QyQrNfGMa5e-3D0obDAGnkHZ1u7nhZ87/view?usp=sharing)
   * [Design Contributions](https://github.com/anitab-org/bridge-in-tech-web/wiki/Design-Contributions)
+* Outreach/Research topics
+    * [refactor useState() to useReducer()](https://docs.google.com/document/d/1rQIwS6z5xqiRy-il5rkJeghvvIDpA1MYSAcEkihaVOc/edit?usp=sharing)
 * Minor issues
   * [Typo and Grammatical Errors - Frontend](https://docs.google.com/document/d/12wqYtC8JvhFPqk8-k6T72c9PNZzzch3HW6Zo38jUjw0/edit?usp=sharing) 
 
