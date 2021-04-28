@@ -22,6 +22,7 @@
   * [Design Contributions](https://github.com/anitab-org/bridge-in-tech-web/wiki/Design-Contributions)
 * Outreach/Research topics
     * [refactor useState() to useReducer()](https://docs.google.com/document/d/1rQIwS6z5xqiRy-il5rkJeghvvIDpA1MYSAcEkihaVOc/edit?usp=sharing)
+    * [remote hosting options](https://docs.google.com/document/d/1E4O-Ro6c-z1WkYy6FcLsfsg813YXRSy-PN6Iy7cmmOk/edit?usp=sharing)
 * Minor issues
   * [Typo and Grammatical Errors - Frontend](https://docs.google.com/document/d/12wqYtC8JvhFPqk8-k6T72c9PNZzzch3HW6Zo38jUjw0/edit?usp=sharing) 
 
